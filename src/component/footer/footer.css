@@ -1,0 +1,13 @@
+.footer {
+  text-align: center;
+  padding: 20px;
+  color: #aaa;
+  font-size: 14px;
+  background: rgba(10, 10, 10, 0.85);
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.span-year {
+  color: #fff;
+  font-weight: 500;
+}

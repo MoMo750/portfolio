@@ -1,0 +1,158 @@
+.landing {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  /* background: linear-gradient(135deg, #0f172a99, #0f172a); */
+  /* background: #0f172a99; */
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.landing-content {
+  max-width: 700px;
+}
+
+.landing h1 {
+  font-size: 48px;
+  margin-bottom: 15px;
+}
+
+.landing h1 span {
+  color: #38bdf8;
+}
+
+.landing p {
+  font-size: 20px;
+  color: #cbd5f5;
+  margin-bottom: 30px;
+}
+
+.landing-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 12px 28px;
+  border-radius: 30px;
+  text-decoration: none;
+  font-weight: 600;
+  transition: all 0.3s ease;
+}
+
+.btn.primary {
+  background: #38bdf8;
+  color: #020617;
+}
+
+.btn.primary:hover {
+  background: #0ea5e9;
+  transform: translateY(-3px);
+}
+
+.btn.secondary {
+  border: 2px solid #38bdf8;
+  color: #38bdf8;
+}
+
+.btn.secondary:hover {
+  background: #38bdf8;
+  color: #020617;
+  transform: translateY(-3px);
+}
+
+.landing-social {
+  display: flex;
+  justify-content: center;
+  gap: 25px;
+  font-size: 26px;
+}
+
+.landing-social a {
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.landing-social a:hover {
+  transform: translateY(-5px) scale(1.1);
+  color: #38bdf8;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .landing h1 {
+    font-size: 36px;
+  }
+
+  .landing p {
+    font-size: 16px;
+  }
+
+  .landing-buttons {
+    flex-direction: column;
+  }
+}
+.typewriter-text {
+  font-size: 20px;
+  color: #cbd5f5;
+  margin-bottom: 30px;
+  min-height: 28px; /* avoids layout shift */
+}
+
+.typewriter-text .cursor {
+  font-weight: bold;
+  color: #38bdf8;
+}
+.landing {
+  position: relative;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Parallax layers */
+.parallax-layer {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 120%;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+  z-index: 0;
+  pointer-events: none;
+}
+
+/* Example backgrounds (replace with your own images) */
+.layer1 {
+  background-image: url('/images/bg-layer1.png');
+  opacity: 0.3;
+}
+
+.layer2 {
+  background-image: url('/images/bg-layer2.png');
+  opacity: 0.5;
+}
+
+/* Foreground content above layers */
+.landing-content {
+  position: relative;
+  z-index: 10;
+  max-width: 700px;
+}
+
+/* Rest of your landing CSS */
+.landing h1 { font-size: 48px; margin-bottom: 15px; }
+.landing h1 span { color: #38bdf8; }
+.landing p { font-size: 20px; color: #cbd5f5; margin-bottom: 30px; }
